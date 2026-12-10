@@ -94,7 +94,7 @@ Delete that file to reset everything, or use **Statistics > Y** in the game.
 
 ## Credits
 
-- Port and code: **ktgkevin28-prog**
+- Port and code: **Kepin**
   - GitHub: [ktgkevin28-prog](https://github.com/ktgkevin28-prog)
   - Discord: Kepin 079
   - Reddit: kepin 7790
