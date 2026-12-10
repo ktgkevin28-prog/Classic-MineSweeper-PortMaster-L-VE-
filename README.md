@@ -8,7 +8,7 @@ Teal background, cream tiles, orange flags, tilted numbers, particle effects, sy
 Developed and tested on **Anbernic RG35XXH** with **muOS (Jacaranda)**.
 The launcher also supports other custom firmwares (see [Compatibility](#compatibility)).
 
-![Gameplay](screenshots/01-theme-teal-klasik.png)
+![Gameplay](01-theme-teal-klasik.png)
 
 ## Features
 
