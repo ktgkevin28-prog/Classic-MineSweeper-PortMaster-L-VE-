@@ -1,4 +1,4 @@
-![Classic Mine Sweeper](logo/banner.png)
+![Classic Mine Sweeper](banner.png)
 
 # Classic Mine Sweeper (PortMaster / LÖVE)
 
@@ -28,7 +28,7 @@ The launcher also supports other custom firmwares (see [Compatibility](#compatib
 
 ## Screenshots
 
-![All themes and screens](screenshots/collage.png)
+![All themes and screens](collage.png)
 
 ## Controls
 
