@@ -1,4 +1,4 @@
-# Classic Mine Sweeper (PortMaster / LÖVE)
+# Classic MineSweeper (PortMaster / LÖVE)
 ![Classic Mine Sweeper](banner.png)
 A Minesweeper port for handhelds running **PortMaster**, built with **LÖVE 11.5**.
 Teal background, cream tiles, orange flags, tilted numbers, particle effects, synthesized music, six color themes and a statistics screen.
@@ -47,8 +47,8 @@ There is also a **Swap A / B buttons** option in the menu if your layout is reve
 
 1. Install **PortMaster** on your device.
 2. Make sure the **love_11.5** runtime is installed (PortMaster installs it together with other LÖVE ports).
-3. Copy `Classic Minesweeper.sh` and the `classicminesweeper` folder into your ports folder, the same place where your other PortMaster games are.
-4. Launch **Classic Minesweeper** from the Ports section.
+3. Copy `Classic MineSweeper.sh` and the `classicminesweeper` folder into your ports folder, the same place where your other PortMaster games are.
+4. Launch **Classic MineSweeper** from the Ports section.
 
 The first launch shows a short "Loading music..." screen while the music is generated.
 
@@ -66,8 +66,8 @@ Only muOS on the RG35XXH has been tested by the author. If it does not work on y
 ## Folder structure
 
 ```
-Minesweeper.sh
-minesweeper/
+Classic MineSweeper.sh
+classicminesweeper/
 ├── port.json
 └── game/
     ├── main.lua
@@ -93,7 +93,7 @@ Delete that file to reset everything, or use **Statistics > Y** in the game.
 
 ## Credits
 
-- Port and code: **Kepin**
+- Port and code: **ktgkevin28-prog**
   - GitHub: [ktgkevin28-prog](https://github.com/ktgkevin28-prog)
   - Discord: Kepin 079
   - Reddit: kepin 7790
