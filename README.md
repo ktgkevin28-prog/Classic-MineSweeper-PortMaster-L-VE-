@@ -68,10 +68,11 @@ Only muOS on the RG35XXH has been tested by the author. If it does not work on y
 ```
 Classic MineSweeper.sh
 classicminesweeper/
-├── port.json
-└── game/
-    ├── main.lua
-    └── conf.lua
+├── game/
+│   ├── main.lua
+│   └── conf.lua
+└── licenses/
+    └── LICENSE.txt
 logo/            (repo only, not needed on the device)
 screenshots/     (repo only, not needed on the device)
 LICENSE
