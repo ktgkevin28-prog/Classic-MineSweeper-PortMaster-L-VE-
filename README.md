@@ -1,7 +1,5 @@
-![Classic Mine Sweeper](banner.png)
-
 # Classic Mine Sweeper (PortMaster / LÖVE)
-
+![Classic Mine Sweeper](banner.png)
 A Minesweeper port for handhelds running **PortMaster**, built with **LÖVE 11.5**.
 Teal background, cream tiles, orange flags, tilted numbers, particle effects, synthesized music, six color themes and a statistics screen.
 
