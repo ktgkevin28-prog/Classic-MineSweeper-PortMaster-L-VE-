@@ -47,8 +47,8 @@ There is also a **Swap A / B buttons** option in the menu if your layout is reve
 
 1. Install **PortMaster** on your device.
 2. Make sure the **love_11.5** runtime is installed (PortMaster installs it together with other LÖVE ports).
-3. Copy `Minesweeper.sh` and the `minesweeper` folder into your ports folder, the same place where your other PortMaster games are.
-4. Launch **Minesweeper** from the Ports section.
+3. Copy `Classic Minesweeper.sh` and the `classicminesweeper` folder into your ports folder, the same place where your other PortMaster games are.
+4. Launch **Classic Minesweeper** from the Ports section.
 
 The first launch shows a short "Loading music..." screen while the music is generated.
 
@@ -61,7 +61,7 @@ The launcher detects both runtime styles automatically:
 - a `love_11.5.squashfs` **file** (most other CFWs)
 
 The game is drawn at 640x480 and scaled to fit other screen sizes.
-Only muOS on the RG35XXH has been tested by the author. If it does not work on your device, please open an issue and attach `minesweeper/log.txt`.
+Only muOS on the RG35XXH has been tested by the author. If it does not work on your device, please open an issue and attach `classicminesweeper/log.txt`.
 
 ## Folder structure
 
@@ -80,12 +80,12 @@ README.md
 
 ## Save data
 
-Settings, best times and statistics are written to `settings.txt` inside the game's LÖVE save folder (under `minesweeper/conf`).
+Settings, best times and statistics are written to `settings.txt` inside the game's LÖVE save folder (under `classicminesweeper/conf`).
 Delete that file to reset everything, or use **Statistics > Y** in the game.
 
 ## Troubleshooting
 
-- **Game closes right away:** open `minesweeper/log.txt`. It shows the CFW, the runtime folders it searched and the path it found.
+- **Game closes right away:** open `classicminesweeper/log.txt`. It shows the CFW, the runtime folders it searched and the path it found.
 - **Runtime not found:** install the `love_11.5` runtime through PortMaster. The launcher looks for a `love_11.5` folder (with `love.aarch64` inside) or a `love_11.5.squashfs` file under PortMaster's `libs` and `runtimes` folders.
 - **No sound:** check the device volume and the **Music** option in the menu. If the music cannot be created, a "Music error" panel explains why and you can continue without music.
 - **Wrong A/B behavior:** toggle **Swap A / B buttons** in the menu.
